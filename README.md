@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Özge 
 
-<!--
-**ozgeAAygul/ozgeAAygul** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+-  2nd year CS student at IYTE
+-  Interested in AI, ML, Data Science
+-  Currently learning: LeetCode, Kaggle, Deep Learning
+-  Goal: Microsoft, Apple, Netflix
 
-Here are some ideas to get you started:
+## Skills
+- **Languages:** Python, SQL
+- **Tools:** Numpy, Pandas, Git
+- **Interests:** AI, Data Analysis, NLP
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- Coming soon...
+
+## Let's Connect
+- 📧 Email: [ozgeaygul62@gmail.com]
+- 💼 LinkedIn: [www.linkedin.com/in/özge-aygül-27b5ba310]
+- 📝 Medium: [https://medium.com/@ozgeaygul62]
